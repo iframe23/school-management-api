@@ -1,0 +1,28 @@
+{
+	"name": "iframe23/school-management-api",
+	"description": "A REST API built with CodeIgniter 3 for managing school-related data including students, courses, schedules, and administrative functions",
+	"type": "project",
+	"homepage": "https://github.com/iframe23/school-management-api",
+	"license": "MIT",
+	"keywords": ["school", "management", "api", "rest", "codeigniter", "php", "education"],
+	"authors": [
+		{
+			"name": "iframe23",
+			"homepage": "https://github.com/iframe23"
+		}
+	],
+	"support": {
+		"issues": "https://github.com/iframe23/school-management-api/issues",
+		"source": "https://github.com/iframe23/school-management-api"
+	},
+	"require": {
+		"php": ">=5.3.7"
+	},
+	"suggest": {
+		"paragonie/random_compat": "Provides better randomness in PHP 5.x"
+	},
+	"require-dev": {
+		"mikey179/vfsStream": "1.1.*",
+		"phpunit/phpunit": "4.* || 5.*"
+	}
+}
